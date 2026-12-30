@@ -45,16 +45,20 @@
     <Compile Include="Forms\MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\MainForm.Designer.cs">
-      <DependentUpon>MainForm.cs</DependentUpon>
+    <Compile Include="Forms\Pages\DashboardPage.cs">
+      <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="Forms\Pages\PlaceholderPage.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <EmbeddedResource Include="Forms\MainForm.resx">
-      <DependentUpon>MainForm.cs</DependentUpon>
-    </EmbeddedResource>
+    <Compile Include="UI\CardPanel.cs" />
+    <Compile Include="UI\EmptyState.cs" />
+    <Compile Include="UI\FlatButton.cs" />
+    <Compile Include="UI\NavButton.cs" />
+    <Compile Include="UI\StatCard.cs" />
+    <Compile Include="UI\StatusBar.cs" />
+    <Compile Include="UI\UiTheme.cs" />
+    <Compile Include="UI\VectorIcons.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
